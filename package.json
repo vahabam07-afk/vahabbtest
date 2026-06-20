@@ -1,0 +1,26 @@
+{
+  "name": "anonymous-chat-bot",
+  "version": "1.0.0",
+  "description": "Anonymous Chat Telegram Bot - forwards user messages to an admin while keeping senders identifiable only to the admin.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "telegram",
+    "telegraf",
+    "bot",
+    "anonymous-chat"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
